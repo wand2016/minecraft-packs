@@ -1,0 +1,13 @@
+name = "バニラ＋影"
+author = "wand2016"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d79c9bbe5a291941586ad961d65e1c8fc173c738bd05746502c51ae515ce6a99"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"

@@ -1,0 +1,21 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "0713ea72696695527d7eafe2d9cbc35185c1d026a84750270dc25c4f82b9cea6"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "358bb105d82a22d9dae3243ae437aa6b1d5344461a22227d01e12a0f89bda9c1"
+metafile = true
+
+[[files]]
+file = "mods/the-twilight-forest.pw.toml"
+hash = "8a58619e467eaae758c1815a27a796ce3adaf3c83928ea25fc52ab99b2f8e2c8"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
+metafile = true

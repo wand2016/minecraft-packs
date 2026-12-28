@@ -1,0 +1,13 @@
+name = "黄昏の森"
+author = "wand2016"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "32d22a1fa3a7c792505d8168ddd16bbd38b0c356afc8aaff88144b30eb74d7e6"
+
+[versions]
+minecraft = "26.3"
+neoforge = "26.3.0.119"

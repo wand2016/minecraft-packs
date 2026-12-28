@@ -1,0 +1,13 @@
+name = "The Twilight Forest"
+filename = "twilightforest-26.3.0-4.11.4066-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "38724b938327799ccf1766256131a780e49f8217"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10175198
+project-id = 227639
